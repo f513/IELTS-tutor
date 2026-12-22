@@ -1,0 +1,45 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:www.bbc.co.uk)",
+      "WebFetch(domain:theconversation.com)",
+      "WebFetch(domain:www.ted.com)",
+      "WebFetch(domain:www.scientificamerican.com)",
+      "Bash(python scripts/daily_gate.py *)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/scripts/daily_gate.py",
+              "--hook"
+            ],
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/scripts/daily_gate.py",
+              "sync"
+            ],
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

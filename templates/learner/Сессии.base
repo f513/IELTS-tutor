@@ -1,0 +1,65 @@
+filters:
+  and:
+    - file.inFolder("learner/sessions")
+    - type == "session"
+properties:
+  file.name:
+    displayName: Занятие
+  date:
+    displayName: Дата
+  skill:
+    displayName: Навык
+  task:
+    displayName: Задание
+  band:
+    displayName: Band
+  errors:
+    displayName: Ошибки
+views:
+  - type: table
+    name: Все занятия
+    order:
+      - date
+      - skill
+      - task
+      - band
+      - errors
+    sort:
+      - property: date
+        direction: DESC
+  - type: table
+    name: Writing
+    filters:
+      and:
+        - skill == "writing"
+    order: [date, task, band, errors]
+    sort:
+      - property: date
+        direction: DESC
+  - type: table
+    name: Speaking
+    filters:
+      and:
+        - skill == "speaking"
+    order: [date, task, band, errors]
+    sort:
+      - property: date
+        direction: DESC
+  - type: table
+    name: Reading
+    filters:
+      and:
+        - skill == "reading"
+    order: [date, task, band, errors]
+    sort:
+      - property: date
+        direction: DESC
+  - type: table
+    name: Listening
+    filters:
+      and:
+        - skill == "listening"
+    order: [date, task, band, errors]
+    sort:
+      - property: date
+        direction: DESC

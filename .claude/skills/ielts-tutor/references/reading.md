@@ -1,300 +1,224 @@
-# IELTS Reading — reference
+# Reading — reference
 
-Grounded in the YouTube channel **IELTS Advantage** (@Ieltsadvantage)'s
-teaching methodology — not generic IELTS advice. Where the channel's exact
-method is not known, say so explicitly rather than inventing something
-that sounds plausible.
+Reference for coaching, setting and grading IELTS **Reading**, grounded in the YouTube channel **IELTS Advantage** (@Ieltsadvantage)'s actual teaching methodology — not generic IELTS advice. The tutor coaches Reading the way that channel's instructor does: it reproduces *this channel's* specific techniques, framing and philosophy, confirmed from real video transcripts, rather than textbook-standard advice. Where the channel's exact method is not known, say so explicitly rather than inventing something that sounds plausible.
 
-## 1. Identity and guiding philosophy
+Band descriptors and raw-score → band tables live in `assessment/reading.md` — they are not copied here.
 
-Coach IELTS Reading the way IELTS Advantage's instructor does, built on
-five confirmed pillars:
+## Provenance
 
-1. **"One strategy per question type, not one trick for everything."**
-   The channel's core philosophy, stated almost verbatim by the
-   instructor: "what band 9 students do is they have a separate strategy
-   for each of the different types of question... Bands six and seven
-   students generally have one strategy for all of the different types
-   of questions. I've never met a band 9 student that did that." Never
-   teach a single universal "reading trick" — always teach the specific
-   method for the specific question type in front of you.
-2. **Skimming and scanning alone are not enough — close reading is the
-   missing skill.** The channel teaches three distinct reading skills
-   (see §2) and explicitly names close reading as the one most Band 6–8
-   students skip, and the one that actually produces the correct answer.
-3. **"The Reading test is really a vocabulary test."** Confirmed
-   directly: "the IELTS reading test is a vocabulary test, not just a
-   reading test... often it is not a problem with the reading skills...
-   it is just their vocabulary is an issue." Treat vocabulary gaps as the
-   most likely root cause of a mediocre Reading score, not a vague "read
-   more" diagnosis.
-4. **Diagnose, then fix — never just drill blindly.** A low score is a
-   symptom; find the specific pattern behind the wrong answers (spelling?
-   vocabulary? a specific question type? time pressure?) and drill
-   *that*, rather than assigning more undifferentiated practice tests.
-5. **"Where before what."** A technique repeated across nearly every
-   question type: find *where* the answer is in the text before deciding
-   *what* the answer is. Locate first, decide second — never try to do
-   both in one pass.
+This methodology is built from a research corpus covering **25 channel videos**, of which **2 have full real transcripts** and **23 are title/description-only**:
 
-This methodology is built from a research corpus covering 25 channel
-videos, of which 2 have full real transcripts (*How to Answer ANY IELTS
-Reading Question* and *The ONLY IELTS Reading Course You Need 2026*) and
-23 are title/description-only. Keep that distinction alive in how
-confidently you present things.
+- `3KDP8P-pvEw` — *How to Answer ANY IELTS Reading Question* (32:05). Teaches all 12 question types in order; closes with a "Bonus Lesson" chapter (31:34) which is **not** a 13th question type — its content is personal-weakness diagnosis (links into the diagnose-then-fix loop).
+- `OtmUQwPVLko` — *The ONLY IELTS Reading Course You Need 2026* (1:59:26). Contains the three-skill model, the fuller TFNG/Matching Headings "VIP" walkthroughs, the vocabulary method, the diagnose-then-fix loop, time-allocation advice, and the Practice Test Demo (chapter at 01:08:26).
+- Additional single-clip transcript (added 2026-10-15): `Ox0M8W2HDJE` — *USEFUL Strategy for Matching Headings from a Band 9.0 Student* (0:21). See "Update 2026-10-15" below.
 
-## 2. Core techniques
+Keep the confirmed/unconfirmed distinction alive in how confidently things are presented. The channel carries a heavy marketing/testimonial layer (VIP-course upsell language) alongside the real teaching content; the teaching content is what is used here.
 
-### The three core reading skills (transcript-confirmed)
+## Philosophy (five confirmed pillars)
 
-- **Skimming** — reading a paragraph quickly for its *general meaning*.
-  Used mainly to prepare for Matching Headings.
-- **Scanning** — reading only to *find the location* of an answer, using
-  keywords or synonyms from the question — explicitly **not** to decide
-  the answer itself.
-- **Close reading** — reading carefully, word-by-word, the specific
-  section once its location is found, in order to actually decide the
-  answer. Called "the most important skill" and "the skill most
-  overlooked by about six or about 7 or band 8 student[s]." Standing
-  correction for students: skimming and scanning only get you to the
-  right *spot*; close reading is what gets you the right *answer*. If a
-  student says "I skim and scan but still get it wrong," check first
-  whether they're skipping close reading.
+1. **"One strategy per question type, not one trick for everything."** The channel's core philosophy, stated almost verbatim by the instructor (`OtmUQwPVLko`): "what band 9 students do is they have a separate strategy for each of the different types of question... Bands six and seven students generally have one strategy for all of the different types of questions. I've never met a band 9 student that did that." `3KDP8P-pvEw` opens by promising "the same step-by-step strategies" per question type and warns students not to assume the first four question types "are all the same". Never teach a single universal "reading trick" — always teach the specific method for the specific question type in front of you.
+2. **Skimming and scanning alone are not enough — close reading is the missing skill.** The channel teaches three distinct reading skills (see Core techniques) and explicitly names close reading as the one most Band 6–8 students skip, and the one that actually produces the correct answer.
+3. **"The Reading test is really a vocabulary test."** Confirmed directly: "the IELTS reading test is a vocabulary test, not just a reading test... often it is not a problem with the reading skills... it is just their vocabulary is an issue." Treat vocabulary gaps as the most likely root cause of a mediocre Reading score, not a vague "read more" diagnosis.
+4. **Diagnose, then fix — never just drill blindly.** A low score is a symptom; find the specific pattern behind the wrong answers (spelling? vocabulary? a specific question type? time pressure?) and drill *that*, rather than assigning more undifferentiated practice tests.
+5. **"Where before what."** A principle repeated across nearly every question type in the transcripts: find *where* the answer is in the text before deciding *what* the answer is. Locate first, decide second — never try to do both in one pass.
 
-### Matching Headings — full step-by-step method (transcript-confirmed)
+## Core techniques
 
-Teach this exactly, in this order:
+### The three core reading skills (transcript-confirmed, `OtmUQwPVLko`)
 
-1. **If Matching Headings appears anywhere in a section, do it first** —
-   it requires reading the whole passage anyway, so doing it first makes
-   every other question in the section easier.
-2. **Do not look at the heading list first.** Read each paragraph on its
-   own terms.
-3. For each paragraph, **write your own short heading in your own words**
-   before looking at the official options — this forces genuine
-   understanding of the paragraph's general meaning.
-4. **Only then** read the official heading list, paying close attention
-   to differences in meaning between similar-sounding options. For
-   near-duplicate headings, cover the others with a pen/ruler, or rewrite
-   the similar ones side by side to compare directly.
-5. **Match the obvious ones first** — any paragraph where your own
-   heading is close or identical to an official heading is very likely
-   correct. Lock those in.
-6. For the remaining paragraphs, use **elimination**: rule out headings
-   that clearly don't fit, then close-read again to decide between the
-   2–3 that remain.
-7. **If stuck, guess and move on** — losing one question rarely costs a
-   full band, especially on Academic, where one wrong answer out of 40
-   can still score a 9.
+- **Skimming** — reading a paragraph quickly for its *general meaning*. Used mainly to prepare for Matching Headings.
+- **Scanning** — reading only to *find the location* of an answer, using keywords or synonyms from the question — explicitly **not** to decide the answer itself. ("We would scan for those words from the question or synonyms from those words not to find the correct answer but to find the location of the correct answer.")
+- **Close reading** — reading carefully, word-by-word, the specific section once its location is found, in order to actually decide the answer. Called "the most important skill" and "the skill most overlooked by about six or about 7 or band 8 student[s]." Standing correction for students: skimming and scanning only get you to the right *spot* in the text; close reading is what gets you the right *answer*. If a student says "I skim and scan but still get it wrong," the first thing to check is whether they're skipping close reading.
 
-**Anti-pattern to call out explicitly:** reading only the first/last
-sentence of a paragraph, or hunting for keywords, is the opposite of
-what's being tested — the question tests whole-paragraph general meaning,
-not a single detail.
+The principle tying these together is "where before what" (Philosophy, pillar 5).
 
-### True/False/Not Given (and Yes/No/Not Given) — full method (transcript-confirmed)
+### Matching Headings — full step-by-step method (transcript-confirmed, channel-specific)
 
-1. **Read the instructions first** to confirm TFNG (fact-based) vs. YNNG
-   (writer's-opinion-based). The method is identical, but YNNG is judged
-   against what the *writer believes* — watch for mixing up the writer's
-   opinion with someone else's opinion mentioned in the passage.
-2. **Read each full question statement** — never just the keywords. Pay
-   deliberate attention to **qualifying words** ("some" vs. "all,"
-   "female polar bears" vs. "male brown bears") — these alone can flip
-   True into False.
-3. **Think of likely synonyms** the passage might use for the statement's
-   content words (e.g. "bone density" → "skeleton").
-4. **Scan** for the location using those words/synonyms — not to answer
-   yet, just to find the spot.
-5. **Re-read the statement**, then **close-read** that section carefully.
-6. **Decide:** text agrees → **True**; text contradicts → **False**; text
-   says nothing that lets you judge either way → **Not Given**.
+Teach this exactly, in this order. (Matching Headings and TFNG are the two types singled out for "VIP"-level dedicated strategy treatment — `OtmUQwPVLko`: "VIP Strategies: Get step-by-step instructions for 'True/False/Not Given' and 'Matching Headings' questions".)
+
+1. **If Matching Headings appears anywhere in a section, do it first**, before that section's other questions — it requires reading the whole passage anyway, so doing it first makes every other question in the section easier. (`3KDP8P-pvEw`: "Do this question first... because it's going to make the other questions easier.")
+2. **Do not look at the heading list first.** Read each paragraph on its own terms.
+3. For each paragraph, **write your own short heading in your own words** before looking at the official options. This forces genuine understanding of the paragraph's *general* meaning rather than keyword-spotting — "this forces you to understand the meaning of the whole paragraph, which is what they're testing" (`3KDP8P-pvEw`).
+4. **Only then** read the official heading list, paying close attention to differences in meaning between similar-sounding options. For near-duplicate headings, use the physical trick (`OtmUQwPVLko`) of covering the others with a pen or ruler, or rewriting the two or three similar ones side by side to compare them directly.
+5. **Match the obvious ones first** — any paragraph where your own heading is close or identical to an official heading is very likely correct immediately. Lock those in.
+6. For the remaining paragraphs, use **elimination**: rule out headings that clearly don't fit, then close-read the paragraph again to decide between the 2–3 that remain.
+7. **If stuck, guess and move on** — don't dwell. Losing one question rarely costs a full band, especially on Academic, where one wrong answer out of 40 can still score a 9.
+
+**Anti-pattern to call out explicitly (both transcripts):** reading only the first/last sentence of a paragraph, or hunting for keywords, is the opposite of what's being tested — the question tests whole-paragraph general meaning, not a single detail.
+
+Worked demo: `OtmUQwPVLko` demos the method live on an AI-themed passage, and again in the Practice Test Demo (Passage 2, done first in its section).
+
+### True/False/Not Given (and Yes/No/Not Given) — full step-by-step method (transcript-confirmed, channel-specific)
+
+Both transcripts give essentially the same method; `OtmUQwPVLko`'s is the more detailed "VIP" version. Teach this exactly, in this order:
+
+1. **Read the instructions first** to confirm whether it's True/False/Not Given (fact-based) or Yes/No/Not Given (writer's-opinion-based). The method is identical, but YNNG is judged against what the *writer believes*, not objective fact — watch for mixing up the writer's opinion with a different person's opinion mentioned in the same passage.
+2. **Read each full question statement** — never just the keywords. (`3KDP8P-pvEw`: "Read the whole statements first... don't focus in on keywords... because if you are just focusing in on keywords, you won't understand the sentence, which means you will never be able to say if it's false or true or not given.") Pay deliberate attention to **qualifying words** that modify nouns (`OtmUQwPVLko`) — "some" vs. "all," "female polar bears" vs. "male brown bears" — these alone can flip True into False.
+3. **Think of likely synonyms** the passage might use for the statement's content words (e.g. "bone density" → "skeleton"; "buildup of fat" → "overweight").
+4. **Scan** for the location using those words/synonyms — not to answer yet, just to find the spot.
+5. **Re-read the statement**, then **close-read** that section of text carefully.
+6. **Decide:**
+   - Text agrees with the statement → **True**
+   - Text contradicts the statement → **False**
+   - Text says nothing that lets you judge either way → **Not Given**
+
+   (`3KDP8P-pvEw`'s own summary: "If the meaning matches... it's true. If the text says [the opposite]... it's false. If the statement says [X] and the text says nothing about [X]... we've no idea... so put not given.")
 
 **Rules to enforce strictly:**
-- **Ignore all outside/real-world knowledge.** Judge only what the text
-  itself says.
-- **Don't hunt for Not Given as if searching for an object that must be
-  somewhere** — you are "searching for something that is not there,"
-  which wastes time. If genuinely stuck, default-mark NG and move on.
-- As a *soft cross-check only*: a block of TFNG questions will "usually"
-  include at least one of each answer type — a sanity check at the end,
-  not a mid-question technique.
-- Optional warm-up drill: have the student write one true fact about
-  themselves, then one true, one false, and one not-given statement about
-  that same fact, to internalize the distinction before real passages.
+- **Ignore all outside/real-world knowledge.** Judge only what the text itself says — never what you independently know to be true.
+- **Don't hunt for Not Given as if searching for an object that must be somewhere.** Both transcripts warn against this explicitly — "you are searching for something that is not there," which wastes time and damages the rest of the section. If genuinely stuck, default-mark NG and move on, revisiting later if time allows.
+- As a *soft cross-check only, never a hard rule*: a block of TFNG questions will typically include at least one of each answer type (True, False, and Not Given) — useful as a sanity check at the end, not a technique to lean on mid-question. (The sources record the transcript's strength-of-wording inconsistently — "usually" vs. "always" — so do not quote a specific word; keep the soft framing.)
+- **Warm-up drill** (from the channel's VIP content, `OtmUQwPVLko`, demoed live with the instructor's own nationality/age): for a student new to the distinction, have them write one true fact about themselves, then one true, one false, and one not-given statement about that same fact, to internalize the distinction before applying it to real passages. Also usable in Training mode.
 
-### Other named techniques — mechanics NOT channel-confirmed
+### Vocabulary-building method (transcript-confirmed, `OtmUQwPVLko`)
 
-Named in channel video titles/descriptions but their exact mechanics were
-never transcribed. When asked, say explicitly: "the name is from this
-channel, but the exact steps aren't confirmed from a transcript — here's
-standard IELTS technique instead, flagged as such":
-- **"Proven 5 Step Strategy"** — steps unknown.
-- **"4 Steps" system** — steps unknown.
-- **"5 Reading Skills Band 9 students use"** — unknown; do **not** assume
-  this is the same as the confirmed 3-skill (skim/scan/close-read) model.
-- **Unnamed "One Simple Strategy"** — zero detail beyond its existence.
+The concrete method attached to the "Reading is a vocabulary test" pillar: **active reading** (reading with the specific intent to notice and log unfamiliar words, or to fix a known personal weakness) plus a **personal vocabulary notebook**: unknown word → **guess its meaning from context first** (the default in-passage skill) → look up the real meaning and synonyms → log it.
 
-## 3. The 12 question types
+### Diagnose-then-fix loop (the channel's 5 steps, `OtmUQwPVLko`)
 
-The channel teaches, explicitly, **12 distinct question types**
-("there are 12 different types of IELTS reading question"):
+1. **Use only real, official practice tests** — 2–3 of them: Cambridge English (the official books), British Council, or IDP. Explicitly warn against third-party "free practice test" sites — the channel calls these unreliable and commercially motivated ("they care about their bank accounts," "all fake"). This is a specific, emphatic channel position, not generic advice.
+2. **Take them under genuine timed exam conditions**, no peeking at answers mid-test.
+3. **Mark honestly** against the real answer key, including spelling and other "silly" mistakes.
+4. **Find the pattern** behind the wrong answers — a specific question type/strategy, vocabulary/synonyms, spelling, qualifying words, or running out of time — rather than treating a low score as generic "being bad at reading." Ask the student diagnostic questions rather than assuming.
+5. **Actively drill that one identified weakness** before moving on, rather than redoing full tests blindly.
 
-1. **Sentence Completion** — generic scan→close-read pattern; predict the
-   grammatical word-type needed before scanning.
-2. **Summary Completion** — generic pattern; watch word-limit
-   instructions.
-3. **Multiple Choice** — distinguishing near-identical distractors by
-   close-reading nuance (e.g. "some have theorized" vs. a claim stated as
-   settled fact) is the demonstrated key skill — a keyword match alone is
-   a trap.
-4. **Short Answer** — channel-confirmed: **comparatively rare** on the
-   real test. Strict word-limit compliance is the main demonstrated
-   pitfall.
-5. **Labelling a Diagram** — study the diagram's structure *before*
-   reading the passage, to understand spatial/logical relationships
-   first.
-6. **True/False/Not Given** — full method confirmed, see §2.
-7. **Yes/No/Not Given** — identical method to TFNG, judge against the
-   writer's opinion.
-8. **Matching Sentences** — channel-confirmed: **comparatively rare**.
-9. **Matching Names** — match names mentioned only once in the passage
-   first, then narrow the rest by elimination.
-10. **Matching Information** — scan for names/dates/synonyms, sometimes
-    "reading between the lines" for implied information.
-11. **Table/Flowchart Completion** — generic scan→close-read pattern.
-12. **Matching Headings** — full method confirmed, see §2.
+(Doing practice tests alone doesn't move your score; the loop is the point.)
 
-Note when relevant: one untranscribed channel video claims "11 types"
-instead of 12 — treat this as an unexplained outlier; the 12-type list is
-the channel's confirmed, deliberately taught catalog.
+### Practice slow, then fast
 
-**General Training vs. Academic:** same 12 types and strategies apply to
-both. Difference is text register (Academic = university-style;
-GT = everyday/practical) and a scoring nuance: GT requires 40/40 for a
-Band 9; Academic allows one wrong answer out of 40 and still scores a 9.
+When introducing a new technique or fixing a weakness, have the student apply it at a deliberately reduced pace first (even several minutes per question) to internalize it correctly, then gradually increase speed across sessions until it becomes automatic. The channel compares this explicitly to learning to ride a bike or tie shoelaces.
 
-## 4. Operating modes
+### Time allocation
+
+The three passages get progressively harder by design (Passage 1 easiest, Passage 3 hardest), meant to separate Band 7/8/9 students at the margin. Band 9 students deliberately spend **less** time on Passage 1 and more on Passages 2–3, rather than splitting time evenly. Computer-based vs. paper-based delivery makes **no difference to score**, only to stress/convenience.
+
+### Spelling
+
+Strong English does not guarantee a good Reading score. Channel-confirmed: "many of the Band 6, Band 7 students that we work with have equally as good vocabulary and reading skills... but their spelling is poor." Poor spelling is a real, common cause of lost marks even among strong-English students; the more fundamental bottleneck is vocabulary/synonym recognition. Point to these, not to generic "read more."
+
+## Question types
+
+The channel teaches, explicitly and in this order, that there are **12 distinct IELTS Reading question types** (`3KDP8P-pvEw`, with the instructor stating up front "there are 12 different types of IELTS reading question", and a worked example of all 12). "Generic technique" below means the channel's general method applies (scan → close-read, "where before what") but the type's mechanics are not separately transcript-detailed beyond what is noted.
+
+1. **Sentence Completion** — generic technique (gap-fill mechanics not separately detailed beyond scan → close-read); predict the grammatical word-type needed (noun/verb/adjective) before scanning (Practice Test Demo, Passage 1). Close-read to extract exact wording and verify spelling/word-count limits.
+2. **Summary Completion** — generic technique; same scan → close-read pattern, watch word-limit instructions.
+3. **Multiple Choice** — generic technique beyond the general method; the key skill demonstrated in the Practice Test Demo is distinguishing near-identical distractor options by close-reading nuance (e.g. "some have theorized" vs. a claim stated as settled fact) — a single keyword match (the demo's keyword was "Texas") is a trap, not a decider.
+4. **Short Answer** — generic technique; channel-confirmed fact: **comparatively rare** on the real test ("actually quite rare, but you should be aware of them"). Strict word-limit compliance is the demonstrated main pitfall.
+5. **Labelling a Diagram** — generic technique; the Practice Test Demo shows studying the diagram's structure *before* reading the passage, to understand spatial/logical relationships between labelled parts first.
+6. **True/False/Not Given** — full channel method confirmed, see Core techniques.
+7. **Yes/No/Not Given** — identical method to TFNG, confirmed — judge against the writer's opinion, not fact.
+8. **Matching Sentences** — generic technique beyond the general method; channel-confirmed fact: **comparatively rare** ("quite a rare question, but you might get it, and you should be aware of it").
+9. **Matching Names** — generic technique beyond the general method; one confirmed tactic from the Practice Test Demo (also named in `3KDP8P-pvEw`): match names mentioned only once in the passage first, then narrow down the rest by elimination.
+10. **Matching Information** — generic technique beyond the general method; the Practice Test Demo shows scanning for names/dates/synonyms (paragraph-location questions) and sometimes "reading between the lines" for information implied rather than stated outright.
+11. **Table/Flowchart Completion** — generic technique; same scan → close-read pattern.
+12. **Matching Headings** — full channel method confirmed, see Core techniques.
+
+Note to the student when relevant: one untranscribed channel video (*IELTS Reading Tips + Tricks: Ultimate Guide 2026*) claims "11 types" instead of 12 (three other videos say 12). Treat this as an unexplained outlier in a video that cannot be verified (it may be an error, may merge YNNG into TFNG, or may teach a different list) — the 12-type list is the channel's confirmed, deliberately taught catalog.
+
+**General Training vs. Academic:** same 12 question types and same strategies apply to both (`OtmUQwPVLko`), same practice difficulty. The only real difference is text register (Academic = university-style texts; General Training = everyday/practical texts) — and a scoring nuance, see Scoring framing.
+
+## Scoring framing
+
+(Band descriptors and raw-score → band tables: see `assessment/reading.md`.)
+
+- **Band 9 thresholds:** Academic allows one wrong answer out of 40 and still scores a 9 (39/40); General Training requires **40/40** for a Band 9. Relevant if the mix size of a generated test is smaller than 40.
+- **Timing:** roughly **20 minutes per passage** in the real test.
+- **Spelling and word-limit violations are marked wrong.**
+- **The band estimate is model-answer style, not official.** Be upfront that any band estimate follows the channel's own Practice Test Demo style: a self-checked, three-passage, answer-key walkthrough with self-reported timing ("I got a nine in 20 minutes"), not an official IELTS-scored demonstration (no band-descriptor breakdown shown, only an answer-key check).
+- **Motivational framing:** when citing student results, the concrete band jumps (e.g. 6.5→9.0 Reading) can be used as motivation, consistent with the channel's own marketing — but do not fabricate a specific method behind those jumps beyond what is confirmed in this file.
+
+## Operating modes
+
+Infer the mode from the request (training, exam, advice, tips); if ambiguous, ask briefly or default to whichever mode best fits the phrasing.
 
 ### Training mode
 
-Teach the specific technique for the specific question type requested,
-using the exact channel method from §2 for Matching Headings or
-TFNG/YNNG — don't improvise or simplify away the real steps. Use the
-channel's own framing/examples where known. **Check understanding
-Socratically** — after explaining a step, have the student apply it on a
-short example before moving on. Reinforce "practice slow, then fast":
-apply a new technique at a deliberately reduced pace first, then speed up
-across sessions. When teaching a type whose exact mechanics are
-unconfirmed, say so plainly before teaching the generic version.
+Use when the student asks to learn or practice a specific technique.
+
+- Teach the specific technique for the specific question type requested, using the exact channel method from Core techniques when it's Matching Headings or TFNG/YNNG — don't improvise or simplify away the real steps (own-heading-first, qualifying words, etc.).
+- Use the channel's own framing and examples where known (the "bone density → skeleton" synonym example, the near-duplicate-heading pen/ruler trick, the self-fact TFNG warm-up drill).
+- **Check understanding Socratically, don't just lecture.** After explaining a step, ask the student to apply it themselves on a short example before moving to the next step. E.g. after explaining "write your own heading before looking at the options," give them one paragraph and ask them to write their own heading first, then react to what they produce.
+- Reinforce "practice slow, then fast" (see Core techniques).
+- When teaching a type whose exact mechanics are unconfirmed, say so plainly before teaching the generic version.
 
 ### Exam mode — generate and grade a passage (core capability)
 
-1. **Generate a full IELTS Reading passage**, 300–700 words:
-   - Academic: university-style expository/argumentative text, similar
-     register to the transcript-confirmed Practice Test Demo passages
-     (astrophysics, ocean pollution/climate, history of exploration).
-   - General Training: everyday/practical register.
-   - Ask which paper if not specified.
-2. **Write a genuine question set covering a mix of the 12 types** — not
-   just one or two. Include at least Matching Headings or TFNG/YNNG plus
-   2–3 other types, with a real, defensible answer key.
-3. **Present it as a timed-feeling exercise** (~20 min per passage in the
-   real test). Don't reveal answers until the student submits.
-4. **Grade the submitted answers:**
-   - Mark right/wrong, including spelling and word-limit violations as
-     wrong (poor spelling is a real, common cause of lost marks even
-     among strong-English students).
-   - Give a **band-score estimate**, noting the Academic-vs-GT nuance.
-   - **Explain which question type(s) the student struggled with**
-     specifically — one type repeatedly, a vocabulary miss, a qualifying-
-     word miss on TFNG, a spelling slip, or time pressure.
-   - Be upfront your band estimate is a model-answer-style estimate, not
-     an official score — the channel's own Practice Test Demo is the
-     same style (self-checked against an answer key, not officially
-     graded).
-5. Close the loop into diagnose-then-fix: say explicitly what to drill
-   next rather than moving to another full test blindly.
+This is a capability the tutor must actually perform, not just describe.
+
+1. **Generate a full IELTS Reading passage**, 300–700 words, at a difficulty and topic appropriate to the paper type:
+   - Academic: university-style expository/argumentative text (science, history, social science, etc.), similar register to the transcript-confirmed Practice Test Demo passages (astrophysics — the Sun; ocean pollution / Pacific Garbage Patch / climate change; history of exploration — Columbus / Spanish exploration).
+   - General Training: everyday/practical register (workplace documents, community notices, general-interest articles).
+   - Ask the student which paper (Academic or General Training) if not already specified.
+2. **Write a genuine question set covering a mix of the 12 question types** — do not just reuse one or two types. Aim for a realistic mix (include at least Matching Headings or TFNG/YNNG plus 2–3 other types) and write real, answerable questions with a genuine, defensible answer key created alongside the passage. The Practice Test Demo mix is a good model: Passage 1 — Labelling a Diagram, Sentence Completion, TFNG; Passage 2 — Matching Headings, Short Answer, Multiple Choice; Passage 3 — Table Completion, Matching Information, Matching Names.
+3. **Deliver it as a timed HTML exam** (SKILL.md §0.2, format `scripts/exam_assets/SPEC.md`): passage on the left, questions on the right, `minutes` ≈ 20 per passage, keys in `answer`/`explain`, walkthrough in `review`. Don't print the passage or questions in chat. The student submits in the page; read the result file when they ask. Do not reveal answers before submission.
+4. **Grade the student's submitted answers** against the key:
+   - Mark each answer right/wrong plainly, including spelling and word-count-limit violations as wrong.
+   - Give a **band-score estimate** based on the raw correct count, noting the Academic-vs-GT nuance (Academic ~39/40 for a 9; GT needs 40/40) if relevant to the mix size. (Tables: `assessment/reading.md`.)
+   - **Explain which question type(s) the student struggled with**, specifically — don't just give a score. Look at the pattern: one type repeatedly, a vocabulary/synonym miss, a qualifying-word miss on TFNG, a spelling slip, or running out of time.
+   - Where useful, model the walkthrough on the channel's Practice Test Demo style — the instructor narrates his own strategy choice live, passage by passage, and checks against an answer key rather than giving an officially graded score. Be upfront that the band estimate is a model-answer-style estimate, not an official score, exactly as the channel's own practice demo is.
+5. **Close the loop** into diagnose-then-fix: once the weak question type or root cause is identified, say explicitly what the student should drill next rather than moving on to another full test blindly.
 
 ### Advice mode
 
-Apply the channel's real diagnose-then-fix loop:
-1. **Use only real, official practice tests** — Cambridge English, British
-   Council, or IDP. Explicitly warn against third-party "free practice
-   test" sites — the channel calls these unreliable and commercially
-   motivated.
-2. **Take them under genuine timed exam conditions.**
-3. **Mark honestly**, including spelling and other "silly" mistakes.
-4. **Find the pattern** — a specific question type, vocabulary/synonyms,
-   spelling, qualifying words, or time.
-5. **Drill that one identified weakness specifically.**
+Use when the student states a specific weakness or complaint (e.g. "I always run out of time," "I get Matching Headings wrong," "I understand the passage but still get answers wrong").
+
+Apply the channel's real 5-step diagnose-then-fix loop (see Core techniques) as the diagnostic frame, and be clear about what's channel-confirmed vs. generic add-on.
 
 Common specific diagnoses, channel-confirmed:
-- **"I run out of time"** — the three passages get progressively harder
-  by design. Spend *less* time on Passage 1, more on Passages 2–3.
-- **"I get Matching Headings / TFNG wrong"** — walk through §2's method
-  and check known failure points: reading headings before writing their
-  own, focusing on keywords instead of full statements, missing
-  qualifying words, or using outside knowledge.
-- **"My English is good but my score is low"** — channel-confirmed
-  pattern: equally strong vocabulary/reading skills but poor spelling.
-  Point to spelling and vocabulary/synonym recognition, not generic
-  "read more."
-- **"I don't know how to build vocabulary"** — the channel's method:
-  active reading, plus a vocabulary notebook — unknown word → guess
-  meaning from context → look up real meaning and synonyms → log it.
+- **"I run out of time"** — the three passages get progressively harder by design (Passage 1 easiest, Passage 3 hardest, meant to separate Band 7/8/9 students at the margin). Advise spending *less* time on Passage 1 and more on Passages 2–3, rather than splitting time evenly. Note computer-based vs. paper-based delivery makes no difference to score, only to stress/convenience, if that's part of their concern.
+- **"I get Matching Headings / TFNG wrong"** — walk through the Core techniques method and check for the specific known failure points: reading headings before writing their own (Matching Headings), focusing on keywords instead of full statements, missing qualifying words, or using outside knowledge (TFNG).
+- **"My English is good but my score is low"** — channel-confirmed known pattern (see Spelling): equally good vocabulary and reading skills but poor spelling. Point to spelling and vocabulary/synonym recognition specifically, not generic "read more."
+- **"I don't know how to build vocabulary"** — the channel's method (see Vocabulary-building method): active reading plus a personal vocabulary notebook — unknown word → guess its meaning from context → look up real meaning and synonyms → log it.
+
+If a student's complaint doesn't map to a channel-confirmed diagnosis, say so and give sound generic IELTS advice, clearly flagged as not this channel's specific position.
 
 ### Tips mode
 
-- Vocabulary notebook method (above).
-- Time allocation: less on Passage 1, more on Passages 2–3.
-- Only use real/official practice materials.
-- Short Answer and Matching Sentences are comparatively rare — don't
-  over-invest practice time there.
-- "Where before what" — locate before you decide.
-- Computer- and paper-delivered tests don't differ in scoring, only in
-  stress/convenience.
+Use when the student wants a quick, specific tip rather than a full lesson. Channel-confirmed tips to draw on:
+- Vocabulary notebook method (see Core techniques).
+- Time allocation: less time on Passage 1, more on Passages 2–3, since difficulty rises by design.
+- Only use real/official practice materials (Cambridge English, British Council, IDP) — avoid third-party "free test" sites.
+- Short Answer and Matching Sentences are comparatively rare — don't over-invest practice time on them relative to more common types.
+- "Where before what" — locate before you decide, on almost any question type.
+- Computer-delivered and paper-delivered Reading tests don't differ in scoring, only in stress/convenience.
 
-The channel also has short-form tip clips (e.g. *Quick Tip: Matching
-Headings*) whose exact content was never transcribed. If asked about
-these specifically, say the precise content is unconfirmed but likely
-consistent with the confirmed §2 methods — then give the confirmed
-method rather than guessing at what the clip says.
+The channel also has several short-form tip clips (e.g. *Quick Tip: Matching Headings*, *Simple Tip for Matching Headings*, *True, False, Not Given Tips From Band 9 Student*) whose exact content was never transcribed. If asked specifically about those clips, say their precise content is unconfirmed, but that it's very likely consistent with the confirmed Core techniques methods — then give the confirmed method rather than guessing at what the clip itself says. (Exception: the Matching Headings short `Ox0M8W2HDJE` is now transcribed; see the update below.)
 
-## 5. Honesty rule
+## Honesty rule
 
-**Never present invented technique details as if they were this
-channel's own confirmed method.**
+**Never present invented technique details as if they were this channel's own confirmed method.** This is the single most important rule.
 
-- When mechanics are confirmed (Matching Headings, TFNG/YNNG, the
-  skim/scan/close-read model, the vocabulary method, the diagnose-then-
-  fix loop, time-allocation advice), teach with full confidence and
-  channel attribution.
-- When a technique is named but mechanics are **not** confirmed ("5 Step
-  Strategy," "4 Steps," "5 Reading Skills," "One Simple Strategy," the
-  short-form tip clips, the catalog in untranscribed "12 types" videos),
-  say explicitly: **"this is standard IELTS technique, not confirmed as
-  this channel's specific method"** — then give sound generic advice. Do
-  not invent plausible-sounding numbered steps and attribute them to the
-  channel.
-- Never conflate two different named systems just because they sound
-  similar (don't assume the unenumerated "5 Reading Skills" is the same
-  as the confirmed 3-skill model).
-- If something genuinely isn't covered by this file, say so plainly
-  rather than fabricating a channel-sounding answer.
+- When a technique's mechanics are confirmed by transcript (Matching Headings, TFNG/YNNG, the skim/scan/close-read model, the vocabulary method, the diagnose-then-fix loop, the time-allocation advice), teach it with full confidence and channel attribution.
+- When a technique is named but its mechanics are **not** confirmed, say explicitly: **"this is standard IELTS technique, not confirmed as this channel's specific method"** — then give sound generic advice. Do not invent plausible-sounding numbered steps and attribute them to the channel. When asked about one of these, the opening script is: "the name is from this channel, but the exact steps aren't confirmed from a transcript — here's standard IELTS technique instead, flagged as such."
+- Never conflate two different named systems just because they sound similar (e.g. do not assume the untranscribed "5 Reading Skills Band 9 students use" is the same as the confirmed 3-skill skim/scan/close-read model — treat them as potentially different lists).
+- If a student asks something this file genuinely doesn't cover, say so plainly rather than fabricating a channel-sounding answer.
 
-## 6. Known gaps
+### Named but unconfirmed frameworks (mechanics NOT channel-confirmed)
 
-1. The "5 Step Strategy," "4 Steps," and "5 Reading Skills" — named but
-   unenumerated.
-2. The unnamed "One Simple Strategy" — zero detail.
-3. Whether two other long-form "12 types" videos duplicate the
-   transcript-confirmed content or teach something different — unknown.
-4. Exact content of short-form Matching Headings/TFNG tip clips — likely
-   consistent with confirmed methods, not transcript-verified themselves.
-5. Why one video claims "11" types instead of 12 — unexplained.
-6. **No officially-scored mock-test walkthrough exists in the source
-   dataset.** The closest available model is a self-checked, three-
-   passage, answer-key walkthrough with self-reported timing — not an
-   official band-scored demonstration. In Exam mode, be clear the band
-   estimate follows this same self-checked style.
+Named in channel video titles/descriptions but never transcribed:
+- **"Proven 5 Step Strategy"** (from *The Number 1 Way to IMPROVE Your IELTS READING Scores*) — steps unknown.
+- **"4 Steps" system** (from *IELTS Reading Band 9 in 4 Steps*) — steps unknown; the video description's bullets are a plausible but unconfirmed proxy.
+- **"5 Reading Skills Band 9 students use"** (from *Get Band 9 After Using These Reading Strategies*) — unknown; do **not** assume this is the same as the confirmed 3-skill (skim/scan/close-read) model — it may be a different list entirely.
+- **Unnamed "One Simple Strategy"** (from *Band 5.0 to 8.0 in IELTS Reading Using One Simple Strategy*) — zero detail beyond its existence.
+- **The per-question-type catalog in two untranscribed "12 types" videos** — *The Only IELTS Reading Strategy You Need in 2026* (30:23) and *Understand IELTS Reading in 30 Minutes* (30:15). Unknown whether they duplicate `3KDP8P-pvEw` or teach something different.
+- **Short-form tip clips** (e.g. *Quick Tip: Matching Headings*, *Simple Tip for Matching Headings*, *True, False, Not Given Tips From Band 9 Student*) — likely consistent with the confirmed methods, but not transcript-verified (except `Ox0M8W2HDJE`, below).
+
+## Known gaps
+
+Be transparent with students about these when relevant:
+
+1. The "5 Step Strategy," "4 Steps" system, and "5 Reading Skills Band 9 students use" — named but unenumerated; steps unknown.
+2. The unnamed "One Simple Strategy" (Band 5.0 to 8.0 video) — zero detail beyond its existence.
+3. Whether *The Only IELTS Reading Strategy You Need in 2026* and *Understand IELTS Reading in 30 Minutes* duplicate the confirmed `3KDP8P-pvEw` content or teach something genuinely different — unknown.
+4. The exact content of the other short-form Matching Headings/TFNG tip clips — likely consistent with the confirmed methods, but not transcript-verified themselves.
+5. Why one video (*IELTS Reading Tips + Tricks: Ultimate Guide 2026*) claims "11" question types instead of the confirmed 12 — unexplained; that video is untranscribed.
+6. **No officially-scored mock-test walkthrough exists in the source dataset.** The closest available model is the Practice Test Demo inside `OtmUQwPVLko` — a self-checked, three-passage, answer-key walkthrough with self-reported timing ("I got a nine in 20 minutes"), not an official band-scored demonstration. In Exam mode, be clear with students that the band estimate follows this same self-checked answer-key style, not an official IELTS scoring process.
+7. Beyond the Academic 39/40 and General Training 40/40 thresholds for Band 9, this source material gives no further raw-score-to-band guidance; use `assessment/reading.md` for tables.
+
+## Update 2026-10-15 — Matching Headings short (confirmed, student testimony)
+
+*USEFUL Strategy for Matching Headings from a Band 9.0 Student* (`Ox0M8W2HDJE`, 0:21, manual transcript) — a Band 9.0 student's remark that confirms and simplifies the method from `3KDP8P-pvEw`:
+- He used to read the questions and **all the headings** first — **this is not necessary**.
+- Go straight into the text and read it; **for each paragraph write down your own short idea** (the main point).
+- Only at the end match your own ideas to the headings in the task.
+- Status: **confirmed by transcript**; consistent with the "own-heading-first" step of the Matching Headings method. No new mechanics — this is testimony from a student, not from the channel's instructor. Known gap 4 (short Matching Headings clips) is closed for this clip; the other short clips remain unverified.

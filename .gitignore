@@ -1,7 +1,25 @@
-data/raw/scrape_stdout.log
-data/raw/scrape.pid
-data/raw/info/
-data/raw/subs/
+# Личные данные ученика: только на его компьютере
+/learner/
+/Обучение/*
+!/Обучение/README.md
+!/Обучение/Тренажёр экзамена.md
+
+# Книги, аудио и расшифровки: авторское право
+/books/*
+!/books/README.md
+*.pdf
+*.epub
+*.djvu
+*.mp3
+*.m4a
+*.wav
+
+# Локальное
+.claude/settings.local.json
+.obsidian/*
+!.obsidian/app.json
+!.obsidian/templates.json
+.trash/
 __pycache__/
 *.pyc
-data/raw/manual_uploads/
+.env

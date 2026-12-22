@@ -1,0 +1,110 @@
+---
+tags: [ielts/question-bank]
+skill: Reading
+type: Matching Features
+---
+# Reading · Matching Features
+
+Блоков в базе: 99. Страница = номер страницы PDF (не печатный номер книги). Ключи — в конце той же книги (раздел Answer Keys).
+
+| Книга | Тест | Часть | Вопросы | Стр. PDF | Файл | Теги |
+|---|---|---|---|---|---|---|
+| 1 | 1 | 1 | 9–15 | 29 | Cambridge IELTS 01.pdf |  |
+| 1 | 1 | 3 | 36–40 | 36 | Cambridge IELTS 01.pdf |  |
+| 1 | 2 | 1 | 1–7 | 48 | Cambridge IELTS 01.pdf |  |
+| 1 | 4 | 2 | 20–23 | 92 | Cambridge IELTS 01.pdf |  |
+| 1 | 4 | 3 | 32–35 | 95 | Cambridge IELTS 01.pdf |  |
+| 2 | 2 | 3 | 31–34 | 21 | Cambridge IELTS 02.pdf |  |
+| 3 | 1 | 2 | 22–24 | 27 | Cambridge IELTS 03.pdf |  |
+| 3 | 4 | 1 | 1–5 | 91 | Cambridge IELTS 03.pdf |  |
+| 4 | 1 | 1 | 9–13 | 15 | Cambridge IELTS 4.01.pdf |  |
+| 4 | 1 | 3 | 30–32 | 23 | Cambridge IELTS 4.01.pdf |  |
+| 4 | 1 | 3 | 33–39 | 24 | Cambridge IELTS 4.01.pdf |  |
+| 4 | 2 | 1 | 5–9 | 11 | Cambridge IELTS 4.02.pdf |  |
+| 4 | 4 | 3 | 32–35 | 19 | Cambridge IELTS 4.04.pdf |  |
+| 5 | 1 | 3 | 38–40 | 29 | Cambridge IELTS 05.pdf |  |
+| 5 | 3 | 1 | 5–10 | 65 | Cambridge IELTS 05.pdf |  |
+| 5 | 3 | 2 | 24–26 | 71 | Cambridge IELTS 05.pdf |  |
+| 5 | 4 | 1 | 8–14 | 104 | Cambridge IELTS 05.pdf |  |
+| 5 | 4 | 2 | 14–17 | 92 | Cambridge IELTS 05.pdf |  |
+| 5 | 4 | 1 | 28–33 | 126 | Cambridge IELTS 05.pdf |  |
+| 6 | 1 | 1 | 8–11 | 15 | Cambridge IELTS 06.pdf |  |
+| 6 | 1 | 2 | 23–26 | 20 | Cambridge IELTS 06.pdf |  |
+| 6 | 2 | 1 | 11–13 | 40 | Cambridge IELTS 06.pdf |  |
+| 6 | 2 | 2 | 14–22 | 43 | Cambridge IELTS 06.pdf |  |
+| 6 | 3 | 2 | 25–27 | 67 | Cambridge IELTS 06.pdf |  |
+| 6 | 3 | 3 | 33–37 | 70 | Cambridge IELTS 06.pdf |  |
+| 6 | 4 | 2 | 14–18 | 88 | Cambridge IELTS 06.pdf |  |
+| 7 | 1 | 3 | 37–40 | 30 | Cambridge IELTS 07.pdf |  |
+| 7 | 2 | 1 | 5–10 | 43 | Cambridge IELTS 07.pdf |  |
+| 7 | 3 | 1 | 7–13 | 69 | Cambridge IELTS 07.pdf |  |
+| 7 | 3 | 3 | 34–39 | 78 | Cambridge IELTS 07.pdf |  |
+| 7 | 4 | 3 | 30–34 | 100 | Cambridge IELTS 07.pdf |  |
+| 7 | 4 | 3 | 35–40 | 101 | Cambridge IELTS 07.pdf |  |
+| 8 | 1 | 1 | 5–8 | 19 | Cambridge IELTS 08.pdf |  |
+| 8 | 2 | 2 | 18–22 | 47 | Cambridge IELTS 08.pdf |  |
+| 8 | 2 | 2 | 23–26 | 47 | Cambridge IELTS 08.pdf |  |
+| 8 | 3 | 1 | 7–10 | 67 | Cambridge IELTS 08.pdf |  |
+| 8 | 4 | 3 | 31–36 | 98 | Cambridge IELTS 08.pdf |  |
+| 8 | 4 | 2 | 32–38 | 126 | Cambridge IELTS 08.pdf |  |
+| 9 | 2 | 2 | 18–21 | 39 | Cambridge IELTS 09.pdf |  |
+| 9 | 3 | 1 | 9–12 | 58 | Cambridge IELTS 09.pdf |  |
+| 9 | 4 | 2 | 20–23 | 86 | Cambridge IELTS 09.pdf |  |
+| 9 | 4 | 1 | 36–40 | 121 | Cambridge IELTS 09.pdf |  |
+| 10 | 2 | 2 | 18–22 | 47 | Cambridge IELTS 10.pdf |  |
+| 10 | 2 | 3 | 27–31 | 51 | Cambridge IELTS 10.pdf |  |
+| 10 | 3 | 3 | 27–31 | 74 | Cambridge IELTS 10.pdf |  |
+| 10 | 4 | 2 | 19–22 | 95 | Cambridge IELTS 10.pdf |  |
+| 10 | 4 | 1 | 32–37 | 127 | Cambridge IELTS 10.pdf |  |
+| 10 | 4 | 1 | 34–39 | 115 | Cambridge IELTS 10.pdf |  |
+| 11 | 1 | 3 | 37–40 | 29 | Cambridge IELTS 11.pdf |  |
+| 11 | 2 | 1 | 5–8 | 43 | Cambridge IELTS 11.pdf |  |
+| 11 | 2 | 3 | 31–33 | 52 | Cambridge IELTS 11.pdf |  |
+| 11 | 4 | 1 | 5–9 | 89 | Cambridge IELTS 11.pdf |  |
+| 11 | 4 | 1 | 10–13 | 90 | Cambridge IELTS 11.pdf |  |
+| 11 | 4 | 3 | 33–36 | 99 | Cambridge IELTS 11.pdf |  |
+| 12 | 6 | 1 | 4–9 | 41 | Cambridge IELTS 12.pdf |  |
+| 12 | 8 | 2 | 19–22 | 87 | Cambridge IELTS 12.pdf |  |
+| 13 | 1 | 2 | 20–23 | 24 | Cambridge IELTS 13.pdf |  |
+| 13 | 2 | 2 | 18–20 | 45 | Cambridge IELTS 13.pdf |  |
+| 13 | 2 | 3 | 32–37 | 50 | Cambridge IELTS 13.pdf |  |
+| 13 | 3 | 2 | 14–17 | 67 | Cambridge IELTS 13.pdf |  |
+| 13 | 3 | 3 | 37–40 | 73 | Cambridge IELTS 13.pdf |  |
+| 13 | 4 | 3 | 30–34 | 93 | Cambridge IELTS 13.pdf |  |
+| 14 | 1 | 3 | 27–31 | 18 | Cambridge IELTS 14.pdf |  |
+| 14 | 3 | 1 | 7–13 | 53 | Cambridge IELTS 14.pdf |  |
+| 14 | 3 | 3 | 27–31 | 60 | Cambridge IELTS 14.pdf |  |
+| 15 | 1 | 3 | 33–37 | 29 | Cambridge IELTS 15.pdf |  |
+| 15 | 2 | 2 | 23–26 | 45 | Cambridge IELTS 15.pdf |  |
+| 15 | 2 | 3 | 32–36 | 49 | Cambridge IELTS 15.pdf |  |
+| 15 | 3 | 3 | 32–36 | 71 | Cambridge IELTS 15.pdf |  |
+| 15 | 4 | 3 | 27–31 | 92 | Cambridge IELTS 15.pdf |  |
+| 16 | 1 | 3 | 31–34 | 28 | Cambridge IELTS 16.pdf |  |
+| 16 | 1 | 3 | 35–40 | 29 | Cambridge IELTS 16.pdf |  |
+| 16 | 2 | 2 | 17–20 | 46 | Cambridge IELTS 16.pdf |  |
+| 16 | 2 | 3 | 31–35 | 51 | Cambridge IELTS 16.pdf |  |
+| 16 | 4 | 2 | 18–22 | 90 | Cambridge IELTS 16.pdf |  |
+| 17 | 1 | 3 | 27–31 | 19 | Cambridge IELTS 17.pdf |  |
+| 17 | 2 | 2 | 19–23 | 36 | Cambridge IELTS 17.pdf |  |
+| 17 | 2 | 3 | 37–40 | 42 | Cambridge IELTS 17.pdf |  |
+| 17 | 3 | 3 | 36–40 | 64 | Cambridge IELTS 17.pdf |  |
+| 18 | 1 | 2 | 19–21 | 25 | Cambridge IELTS 18.pdf |  |
+| 18 | 1 | 3 | 36–40 | 30 | Cambridge IELTS 18.pdf |  |
+| 18 | 2 | 2 | 24–26 | 49 | Cambridge IELTS 18.pdf |  |
+| 18 | 3 | 1 | 9–13 | 66 | Cambridge IELTS 18.pdf |  |
+| 18 | 3 | 3 | 31–35 | 75 | Cambridge IELTS 18.pdf |  |
+| 18 | 4 | 2 | 17–22 | 93 | Cambridge IELTS 18.pdf |  |
+| 18 | 4 | 3 | 31–36 | 96 | Cambridge IELTS 18.pdf |  |
+| 19 | 1 | 3 | 31–36 | 29 | Cambridge IELTS 19.pdf |  |
+| 19 | 2 | 3 | 27–32 | 51 | Cambridge IELTS 19.pdf |  |
+| 19 | 3 | 2 | 23–26 | 70 | Cambridge IELTS 19.pdf |  |
+| 19 | 4 | 2 | 18–23 | 91 | Cambridge IELTS 19.pdf |  |
+| 20 | 1 | 2 | 19–23 | 14 | Cambridge IELTS 20.pdf |  |
+| 20 | 2 | 3 | 33–37 | 56 | Cambridge IELTS 20.pdf |  |
+| 20 | 3 | 3 | 27–33 | 89 | Cambridge IELTS 20.pdf |  |
+| 20 | 4 | 2 | 23–26 | 116 | Cambridge IELTS 20.pdf |  |
+| 21 | 1 | 2 | 22–26 | 25 | Cambridge IELTS 21.pdf |  |
+| 21 | 1 | 3 | 31–36 | 29 | Cambridge IELTS 21.pdf |  |
+| 21 | 2 | 3 | 30–35 | 50 | Cambridge IELTS 21.pdf |  |
+| 21 | 4 | 2 | 14–19 | 88 | Cambridge IELTS 21.pdf |  |
+| 21 | 4 | 3 | 27–32 | 92 | Cambridge IELTS 21.pdf |  |

@@ -1,0 +1,1242 @@
+[
+ {
+  "book": 1,
+  "test": 1,
+  "task": 1,
+  "type": "Task 1 · Pie chart",
+  "page": 37,
+  "pdf": "Cambridge IELTS 01.pdf"
+ },
+ {
+  "book": 1,
+  "test": 1,
+  "task": 2,
+  "type": "Task 2 · Two-part question",
+  "page": 38,
+  "pdf": "Cambridge IELTS 01.pdf"
+ },
+ {
+  "book": 1,
+  "test": 2,
+  "task": 1,
+  "type": "Task 1 GT · Letter",
+  "page": 57,
+  "pdf": "Cambridge IELTS 01.pdf"
+ },
+ {
+  "book": 1,
+  "test": 2,
+  "task": 2,
+  "type": "Task 2 · Two-part question",
+  "page": 58,
+  "pdf": "Cambridge IELTS 01.pdf"
+ },
+ {
+  "book": 1,
+  "test": 3,
+  "task": 1,
+  "type": "Task 1 GT · Letter",
+  "page": 78,
+  "pdf": "Cambridge IELTS 01.pdf"
+ },
+ {
+  "book": 1,
+  "test": 3,
+  "task": 2,
+  "type": "Task 2 · Two-part question",
+  "page": 79,
+  "pdf": "Cambridge IELTS 01.pdf"
+ },
+ {
+  "book": 1,
+  "test": 4,
+  "task": 1,
+  "type": "Task 1 GT · Letter",
+  "page": 97,
+  "pdf": "Cambridge IELTS 01.pdf"
+ },
+ {
+  "book": 1,
+  "test": 4,
+  "task": 2,
+  "type": "Task 2 · Другое",
+  "page": 98,
+  "pdf": "Cambridge IELTS 01.pdf"
+ },
+ {
+  "book": 1,
+  "test": 5,
+  "task": 1,
+  "type": "Task 1 GT · Letter",
+  "page": 111,
+  "pdf": "Cambridge IELTS 01.pdf"
+ },
+ {
+  "book": 1,
+  "test": 5,
+  "task": 2,
+  "type": "Task 2 · Two-part question",
+  "page": 112,
+  "pdf": "Cambridge IELTS 01.pdf"
+ },
+ {
+  "book": 3,
+  "test": 1,
+  "task": 1,
+  "type": "Task 1 GT · Letter",
+  "page": 32,
+  "pdf": "Cambridge IELTS 03.pdf"
+ },
+ {
+  "book": 3,
+  "test": 1,
+  "task": 2,
+  "type": "Task 2 · Opinion (agree / disagree)",
+  "page": 33,
+  "pdf": "Cambridge IELTS 03.pdf"
+ },
+ {
+  "book": 3,
+  "test": 2,
+  "task": 1,
+  "type": "Task 1 GT · Letter",
+  "page": 56,
+  "pdf": "Cambridge IELTS 03.pdf"
+ },
+ {
+  "book": 3,
+  "test": 2,
+  "task": 2,
+  "type": "Task 2 · Opinion (agree / disagree)",
+  "page": 57,
+  "pdf": "Cambridge IELTS 03.pdf"
+ },
+ {
+  "book": 3,
+  "test": 3,
+  "task": 1,
+  "type": "Task 1 GT · Letter",
+  "page": 78,
+  "pdf": "Cambridge IELTS 03.pdf"
+ },
+ {
+  "book": 3,
+  "test": 3,
+  "task": 2,
+  "type": "Task 2 · Другое",
+  "page": 79,
+  "pdf": "Cambridge IELTS 03.pdf"
+ },
+ {
+  "book": 3,
+  "test": 4,
+  "task": 1,
+  "type": "Task 1 GT · Letter",
+  "page": 102,
+  "pdf": "Cambridge IELTS 03.pdf"
+ },
+ {
+  "book": 3,
+  "test": 4,
+  "task": 2,
+  "type": "Task 2 · Opinion (agree / disagree)",
+  "page": 103,
+  "pdf": "Cambridge IELTS 03.pdf"
+ },
+ {
+  "book": 3,
+  "test": 5,
+  "task": 1,
+  "type": "Task 1 GT · Letter",
+  "page": 117,
+  "pdf": "Cambridge IELTS 03.pdf"
+ },
+ {
+  "book": 3,
+  "test": 5,
+  "task": 2,
+  "type": "Task 2 · Opinion (agree / disagree)",
+  "page": 118,
+  "pdf": "Cambridge IELTS 03.pdf"
+ },
+ {
+  "book": 3,
+  "test": 6,
+  "task": 1,
+  "type": "Task 1 GT · Letter",
+  "page": 130,
+  "pdf": "Cambridge IELTS 03.pdf"
+ },
+ {
+  "book": 3,
+  "test": 6,
+  "task": 2,
+  "type": "Task 2 · Другое",
+  "page": 131,
+  "pdf": "Cambridge IELTS 03.pdf"
+ },
+ {
+  "book": 5,
+  "test": 1,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 30,
+  "pdf": "Cambridge IELTS 05.pdf"
+ },
+ {
+  "book": 5,
+  "test": 1,
+  "task": 2,
+  "type": "Task 2 · Другое",
+  "page": 31,
+  "pdf": "Cambridge IELTS 05.pdf"
+ },
+ {
+  "book": 5,
+  "test": 2,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 53,
+  "pdf": "Cambridge IELTS 05.pdf"
+ },
+ {
+  "book": 5,
+  "test": 2,
+  "task": 2,
+  "type": "Task 2 · Advantages / disadvantages",
+  "page": 54,
+  "pdf": "Cambridge IELTS 05.pdf"
+ },
+ {
+  "book": 5,
+  "test": 3,
+  "task": 1,
+  "type": "Task 1 · Map / plan",
+  "page": 76,
+  "pdf": "Cambridge IELTS 05.pdf"
+ },
+ {
+  "book": 5,
+  "test": 3,
+  "task": 2,
+  "type": "Task 2 · Discuss both views + opinion",
+  "page": 77,
+  "pdf": "Cambridge IELTS 05.pdf"
+ },
+ {
+  "book": 5,
+  "test": 4,
+  "task": 1,
+  "type": "Task 1 · Table",
+  "page": 99,
+  "pdf": "Cambridge IELTS 05.pdf"
+ },
+ {
+  "book": 5,
+  "test": 4,
+  "task": 2,
+  "type": "Task 2 · Другое",
+  "page": 100,
+  "pdf": "Cambridge IELTS 05.pdf"
+ },
+ {
+  "book": 5,
+  "test": 5,
+  "task": 1,
+  "type": "Task 1 GT · Letter",
+  "page": 114,
+  "pdf": "Cambridge IELTS 05.pdf"
+ },
+ {
+  "book": 5,
+  "test": 6,
+  "task": 1,
+  "type": "Task 1 GT · Letter",
+  "page": 128,
+  "pdf": "Cambridge IELTS 05.pdf"
+ },
+ {
+  "book": 6,
+  "test": 1,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 25,
+  "pdf": "Cambridge IELTS 06.pdf"
+ },
+ {
+  "book": 6,
+  "test": 1,
+  "task": 2,
+  "type": "Task 2 · Opinion (agree / disagree)",
+  "page": 26,
+  "pdf": "Cambridge IELTS 06.pdf"
+ },
+ {
+  "book": 6,
+  "test": 2,
+  "task": 1,
+  "type": "Task 1 · Table",
+  "page": 49,
+  "pdf": "Cambridge IELTS 06.pdf"
+ },
+ {
+  "book": 6,
+  "test": 2,
+  "task": 2,
+  "type": "Task 2 · Discuss both views + opinion",
+  "page": 50,
+  "pdf": "Cambridge IELTS 06.pdf"
+ },
+ {
+  "book": 6,
+  "test": 3,
+  "task": 1,
+  "type": "Task 1 · Process / diagram",
+  "page": 72,
+  "pdf": "Cambridge IELTS 06.pdf"
+ },
+ {
+  "book": 6,
+  "test": 3,
+  "task": 2,
+  "type": "Task 2 · Discuss both views + opinion",
+  "page": 73,
+  "pdf": "Cambridge IELTS 06.pdf"
+ },
+ {
+  "book": 7,
+  "test": 1,
+  "task": 1,
+  "type": "Task 1 · Table",
+  "page": 31,
+  "pdf": "Cambridge IELTS 07.pdf"
+ },
+ {
+  "book": 7,
+  "test": 1,
+  "task": 2,
+  "type": "Task 2 · Discuss both views + opinion",
+  "page": 32,
+  "pdf": "Cambridge IELTS 07.pdf"
+ },
+ {
+  "book": 7,
+  "test": 2,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 54,
+  "pdf": "Cambridge IELTS 07.pdf"
+ },
+ {
+  "book": 7,
+  "test": 2,
+  "task": 2,
+  "type": "Task 2 · Discuss both views + opinion",
+  "page": 55,
+  "pdf": "Cambridge IELTS 07.pdf"
+ },
+ {
+  "book": 7,
+  "test": 3,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 79,
+  "pdf": "Cambridge IELTS 07.pdf"
+ },
+ {
+  "book": 7,
+  "test": 3,
+  "task": 2,
+  "type": "Task 2 · Two-part question",
+  "page": 80,
+  "pdf": "Cambridge IELTS 07.pdf"
+ },
+ {
+  "book": 7,
+  "test": 4,
+  "task": 1,
+  "type": "Task 1 · Pie chart",
+  "page": 102,
+  "pdf": "Cambridge IELTS 07.pdf"
+ },
+ {
+  "book": 7,
+  "test": 4,
+  "task": 2,
+  "type": "Task 2 · Другое",
+  "page": 103,
+  "pdf": "Cambridge IELTS 07.pdf"
+ },
+ {
+  "book": 7,
+  "test": 5,
+  "task": 1,
+  "type": "Task 1 GT · Letter",
+  "page": 117,
+  "pdf": "Cambridge IELTS 07.pdf"
+ },
+ {
+  "book": 7,
+  "test": 6,
+  "task": 1,
+  "type": "Task 1 GT · Letter",
+  "page": 129,
+  "pdf": "Cambridge IELTS 07.pdf"
+ },
+ {
+  "book": 8,
+  "test": 1,
+  "task": 1,
+  "type": "Task 1 · Pie chart",
+  "page": 29,
+  "pdf": "Cambridge IELTS 08.pdf"
+ },
+ {
+  "book": 8,
+  "test": 1,
+  "task": 2,
+  "type": "Task 2 · Discuss both views + opinion",
+  "page": 30,
+  "pdf": "Cambridge IELTS 08.pdf"
+ },
+ {
+  "book": 8,
+  "test": 2,
+  "task": 1,
+  "type": "Task 1 · Pie chart",
+  "page": 52,
+  "pdf": "Cambridge IELTS 08.pdf"
+ },
+ {
+  "book": 8,
+  "test": 2,
+  "task": 2,
+  "type": "Task 2 · Advantages / disadvantages",
+  "page": 53,
+  "pdf": "Cambridge IELTS 08.pdf"
+ },
+ {
+  "book": 8,
+  "test": 3,
+  "task": 1,
+  "type": "Task 1 · Process / diagram",
+  "page": 77,
+  "pdf": "Cambridge IELTS 08.pdf"
+ },
+ {
+  "book": 8,
+  "test": 3,
+  "task": 2,
+  "type": "Task 2 · Problem / causes / solutions",
+  "page": 78,
+  "pdf": "Cambridge IELTS 08.pdf"
+ },
+ {
+  "book": 8,
+  "test": 4,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 100,
+  "pdf": "Cambridge IELTS 08.pdf"
+ },
+ {
+  "book": 8,
+  "test": 4,
+  "task": 2,
+  "type": "Task 2 · Problem / causes / solutions",
+  "page": 101,
+  "pdf": "Cambridge IELTS 08.pdf"
+ },
+ {
+  "book": 8,
+  "test": 5,
+  "task": 1,
+  "type": "Task 1 GT · Letter",
+  "page": 115,
+  "pdf": "Cambridge IELTS 08.pdf"
+ },
+ {
+  "book": 8,
+  "test": 6,
+  "task": 1,
+  "type": "Task 1 GT · Letter",
+  "page": 128,
+  "pdf": "Cambridge IELTS 08.pdf"
+ },
+ {
+  "book": 9,
+  "test": 1,
+  "task": 1,
+  "type": "Task 1 · Map / plan",
+  "page": 22,
+  "pdf": "Cambridge IELTS 09.pdf"
+ },
+ {
+  "book": 9,
+  "test": 1,
+  "task": 2,
+  "type": "Task 2 · Advantages / disadvantages",
+  "page": 23,
+  "pdf": "Cambridge IELTS 09.pdf"
+ },
+ {
+  "book": 9,
+  "test": 2,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 45,
+  "pdf": "Cambridge IELTS 09.pdf"
+ },
+ {
+  "book": 9,
+  "test": 2,
+  "task": 2,
+  "type": "Task 2 · Opinion (agree / disagree)",
+  "page": 46,
+  "pdf": "Cambridge IELTS 09.pdf"
+ },
+ {
+  "book": 9,
+  "test": 3,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 68,
+  "pdf": "Cambridge IELTS 09.pdf"
+ },
+ {
+  "book": 9,
+  "test": 3,
+  "task": 2,
+  "type": "Task 2 · Discuss both views + opinion",
+  "page": 69,
+  "pdf": "Cambridge IELTS 09.pdf"
+ },
+ {
+  "book": 9,
+  "test": 4,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 93,
+  "pdf": "Cambridge IELTS 09.pdf"
+ },
+ {
+  "book": 9,
+  "test": 4,
+  "task": 2,
+  "type": "Task 2 · Opinion (agree / disagree)",
+  "page": 94,
+  "pdf": "Cambridge IELTS 09.pdf"
+ },
+ {
+  "book": 9,
+  "test": 5,
+  "task": 1,
+  "type": "Task 1 GT · Letter",
+  "page": 109,
+  "pdf": "Cambridge IELTS 09.pdf"
+ },
+ {
+  "book": 9,
+  "test": 6,
+  "task": 1,
+  "type": "Task 1 GT · Letter",
+  "page": 122,
+  "pdf": "Cambridge IELTS 09.pdf"
+ },
+ {
+  "book": 10,
+  "test": 1,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 30,
+  "pdf": "Cambridge IELTS 10.pdf"
+ },
+ {
+  "book": 10,
+  "test": 1,
+  "task": 2,
+  "type": "Task 2 · Opinion (agree / disagree)",
+  "page": 31,
+  "pdf": "Cambridge IELTS 10.pdf"
+ },
+ {
+  "book": 10,
+  "test": 2,
+  "task": 1,
+  "type": "Task 1 · Другое",
+  "page": 54,
+  "pdf": "Cambridge IELTS 10.pdf"
+ },
+ {
+  "book": 10,
+  "test": 2,
+  "task": 2,
+  "type": "Task 2 · Discuss both views + opinion",
+  "page": 55,
+  "pdf": "Cambridge IELTS 10.pdf"
+ },
+ {
+  "book": 10,
+  "test": 3,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 77,
+  "pdf": "Cambridge IELTS 10.pdf"
+ },
+ {
+  "book": 10,
+  "test": 3,
+  "task": 2,
+  "type": "Task 2 · Advantages / disadvantages",
+  "page": 78,
+  "pdf": "Cambridge IELTS 10.pdf"
+ },
+ {
+  "book": 10,
+  "test": 4,
+  "task": 1,
+  "type": "Task 1 · Process / diagram",
+  "page": 101,
+  "pdf": "Cambridge IELTS 10.pdf"
+ },
+ {
+  "book": 10,
+  "test": 4,
+  "task": 2,
+  "type": "Task 2 · Advantages / disadvantages",
+  "page": 102,
+  "pdf": "Cambridge IELTS 10.pdf"
+ },
+ {
+  "book": 10,
+  "test": 5,
+  "task": 1,
+  "type": "Task 1 GT · Letter",
+  "page": 116,
+  "pdf": "Cambridge IELTS 10.pdf"
+ },
+ {
+  "book": 10,
+  "test": 6,
+  "task": 1,
+  "type": "Task 1 GT · Letter",
+  "page": 129,
+  "pdf": "Cambridge IELTS 10.pdf"
+ },
+ {
+  "book": 11,
+  "test": 1,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 30,
+  "pdf": "Cambridge IELTS 11.pdf"
+ },
+ {
+  "book": 11,
+  "test": 1,
+  "task": 2,
+  "type": "Task 2 · Opinion (agree / disagree)",
+  "page": 31,
+  "pdf": "Cambridge IELTS 11.pdf"
+ },
+ {
+  "book": 11,
+  "test": 2,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 54,
+  "pdf": "Cambridge IELTS 11.pdf"
+ },
+ {
+  "book": 11,
+  "test": 2,
+  "task": 2,
+  "type": "Task 2 · Другое",
+  "page": 55,
+  "pdf": "Cambridge IELTS 11.pdf"
+ },
+ {
+  "book": 11,
+  "test": 3,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 77,
+  "pdf": "Cambridge IELTS 11.pdf"
+ },
+ {
+  "book": 11,
+  "test": 3,
+  "task": 2,
+  "type": "Task 2 · Discuss both views + opinion",
+  "page": 78,
+  "pdf": "Cambridge IELTS 11.pdf"
+ },
+ {
+  "book": 11,
+  "test": 4,
+  "task": 1,
+  "type": "Task 1 · Table",
+  "page": 100,
+  "pdf": "Cambridge IELTS 11.pdf"
+ },
+ {
+  "book": 11,
+  "test": 4,
+  "task": 2,
+  "type": "Task 2 · Discuss both views + opinion",
+  "page": 101,
+  "pdf": "Cambridge IELTS 11.pdf"
+ },
+ {
+  "book": 12,
+  "test": 1,
+  "task": 1,
+  "type": "Task 1 · Bar chart",
+  "page": 28,
+  "pdf": "Cambridge IELTS 12.pdf"
+ },
+ {
+  "book": 12,
+  "test": 1,
+  "task": 2,
+  "type": "Task 2 · Discuss both views + opinion",
+  "page": 29,
+  "pdf": "Cambridge IELTS 12.pdf"
+ },
+ {
+  "book": 12,
+  "test": 2,
+  "task": 1,
+  "type": "Task 1 · Map / plan",
+  "page": 51,
+  "pdf": "Cambridge IELTS 12.pdf"
+ },
+ {
+  "book": 12,
+  "test": 2,
+  "task": 2,
+  "type": "Task 2 · Advantages / disadvantages",
+  "page": 52,
+  "pdf": "Cambridge IELTS 12.pdf"
+ },
+ {
+  "book": 12,
+  "test": 3,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 72,
+  "pdf": "Cambridge IELTS 12.pdf"
+ },
+ {
+  "book": 12,
+  "test": 3,
+  "task": 2,
+  "type": "Task 2 · Discuss both views + opinion",
+  "page": 73,
+  "pdf": "Cambridge IELTS 12.pdf"
+ },
+ {
+  "book": 12,
+  "test": 4,
+  "task": 1,
+  "type": "Task 1 · Process / diagram",
+  "page": 93,
+  "pdf": "Cambridge IELTS 12.pdf"
+ },
+ {
+  "book": 12,
+  "test": 4,
+  "task": 2,
+  "type": "Task 2 · Discuss both views + opinion",
+  "page": 94,
+  "pdf": "Cambridge IELTS 12.pdf"
+ },
+ {
+  "book": 13,
+  "test": 1,
+  "task": 1,
+  "type": "Task 1 · Map / plan",
+  "page": 30,
+  "pdf": "Cambridge IELTS 13.pdf"
+ },
+ {
+  "book": 13,
+  "test": 1,
+  "task": 2,
+  "type": "Task 2 · Другое",
+  "page": 31,
+  "pdf": "Cambridge IELTS 13.pdf"
+ },
+ {
+  "book": 13,
+  "test": 2,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 52,
+  "pdf": "Cambridge IELTS 13.pdf"
+ },
+ {
+  "book": 13,
+  "test": 2,
+  "task": 2,
+  "type": "Task 2 · Opinion (agree / disagree)",
+  "page": 53,
+  "pdf": "Cambridge IELTS 13.pdf"
+ },
+ {
+  "book": 13,
+  "test": 3,
+  "task": 1,
+  "type": "Task 1 · Bar chart",
+  "page": 74,
+  "pdf": "Cambridge IELTS 13.pdf"
+ },
+ {
+  "book": 13,
+  "test": 3,
+  "task": 2,
+  "type": "Task 2 · Другое",
+  "page": 75,
+  "pdf": "Cambridge IELTS 13.pdf"
+ },
+ {
+  "book": 13,
+  "test": 4,
+  "task": 1,
+  "type": "Task 1 · Map / plan",
+  "page": 95,
+  "pdf": "Cambridge IELTS 13.pdf"
+ },
+ {
+  "book": 13,
+  "test": 4,
+  "task": 2,
+  "type": "Task 2 · Problem / causes / solutions",
+  "page": 96,
+  "pdf": "Cambridge IELTS 13.pdf"
+ },
+ {
+  "book": 14,
+  "test": 1,
+  "task": 1,
+  "type": "Task 1 · Другое",
+  "page": 20,
+  "pdf": "Cambridge IELTS 14.pdf"
+ },
+ {
+  "book": 14,
+  "test": 1,
+  "task": 2,
+  "type": "Task 2 · Discuss both views + opinion",
+  "page": 21,
+  "pdf": "Cambridge IELTS 14.pdf"
+ },
+ {
+  "book": 14,
+  "test": 2,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 41,
+  "pdf": "Cambridge IELTS 14.pdf"
+ },
+ {
+  "book": 14,
+  "test": 2,
+  "task": 2,
+  "type": "Task 2 · Discuss both views + opinion",
+  "page": 42,
+  "pdf": "Cambridge IELTS 14.pdf"
+ },
+ {
+  "book": 14,
+  "test": 3,
+  "task": 1,
+  "type": "Task 1 · Process / diagram",
+  "page": 63,
+  "pdf": "Cambridge IELTS 14.pdf"
+ },
+ {
+  "book": 14,
+  "test": 3,
+  "task": 2,
+  "type": "Task 2 · Opinion (agree / disagree)",
+  "page": 64,
+  "pdf": "Cambridge IELTS 14.pdf"
+ },
+ {
+  "book": 15,
+  "test": 1,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 30,
+  "pdf": "Cambridge IELTS 15.pdf"
+ },
+ {
+  "book": 15,
+  "test": 1,
+  "task": 2,
+  "type": "Task 2 · Two-part question",
+  "page": 31,
+  "pdf": "Cambridge IELTS 15.pdf"
+ },
+ {
+  "book": 15,
+  "test": 2,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 51,
+  "pdf": "Cambridge IELTS 15.pdf"
+ },
+ {
+  "book": 15,
+  "test": 2,
+  "task": 2,
+  "type": "Task 2 · Opinion (agree / disagree)",
+  "page": 52,
+  "pdf": "Cambridge IELTS 15.pdf"
+ },
+ {
+  "book": 15,
+  "test": 3,
+  "task": 1,
+  "type": "Task 1 · Process / diagram",
+  "page": 73,
+  "pdf": "Cambridge IELTS 15.pdf"
+ },
+ {
+  "book": 15,
+  "test": 3,
+  "task": 2,
+  "type": "Task 2 · Discuss both views + opinion",
+  "page": 74,
+  "pdf": "Cambridge IELTS 15.pdf"
+ },
+ {
+  "book": 15,
+  "test": 4,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 95,
+  "pdf": "Cambridge IELTS 15.pdf"
+ },
+ {
+  "book": 15,
+  "test": 4,
+  "task": 2,
+  "type": "Task 2 · Advantages / disadvantages",
+  "page": 96,
+  "pdf": "Cambridge IELTS 15.pdf"
+ },
+ {
+  "book": 16,
+  "test": 1,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 30,
+  "pdf": "Cambridge IELTS 16.pdf"
+ },
+ {
+  "book": 16,
+  "test": 1,
+  "task": 2,
+  "type": "Task 2 · Two-part question",
+  "page": 31,
+  "pdf": "Cambridge IELTS 16.pdf"
+ },
+ {
+  "book": 16,
+  "test": 2,
+  "task": 1,
+  "type": "Task 1 · Process / diagram",
+  "page": 53,
+  "pdf": "Cambridge IELTS 16.pdf"
+ },
+ {
+  "book": 16,
+  "test": 2,
+  "task": 2,
+  "type": "Task 2 · Advantages / disadvantages",
+  "page": 54,
+  "pdf": "Cambridge IELTS 16.pdf"
+ },
+ {
+  "book": 16,
+  "test": 3,
+  "task": 1,
+  "type": "Task 1 · Map / plan",
+  "page": 74,
+  "pdf": "Cambridge IELTS 16.pdf"
+ },
+ {
+  "book": 16,
+  "test": 3,
+  "task": 2,
+  "type": "Task 2 · Opinion (agree / disagree)",
+  "page": 75,
+  "pdf": "Cambridge IELTS 16.pdf"
+ },
+ {
+  "book": 16,
+  "test": 4,
+  "task": 1,
+  "type": "Task 1 · Process / diagram",
+  "page": 96,
+  "pdf": "Cambridge IELTS 16.pdf"
+ },
+ {
+  "book": 16,
+  "test": 4,
+  "task": 2,
+  "type": "Task 2 · Advantages / disadvantages",
+  "page": 97,
+  "pdf": "Cambridge IELTS 16.pdf"
+ },
+ {
+  "book": 17,
+  "test": 1,
+  "task": 1,
+  "type": "Task 1 · Map / plan",
+  "page": 21,
+  "pdf": "Cambridge IELTS 17.pdf"
+ },
+ {
+  "book": 17,
+  "test": 1,
+  "task": 2,
+  "type": "Task 2 · Advantages / disadvantages",
+  "page": 22,
+  "pdf": "Cambridge IELTS 17.pdf"
+ },
+ {
+  "book": 17,
+  "test": 2,
+  "task": 2,
+  "type": "Task 2 · Two-part question",
+  "page": 44,
+  "pdf": "Cambridge IELTS 17.pdf"
+ },
+ {
+  "book": 17,
+  "test": 2,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 65,
+  "pdf": "Cambridge IELTS 17.pdf"
+ },
+ {
+  "book": 17,
+  "test": 3,
+  "task": 2,
+  "type": "Task 2 · Discuss both views + opinion",
+  "page": 66,
+  "pdf": "Cambridge IELTS 17.pdf"
+ },
+ {
+  "book": 17,
+  "test": 3,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 86,
+  "pdf": "Cambridge IELTS 17.pdf"
+ },
+ {
+  "book": 17,
+  "test": 4,
+  "task": 2,
+  "type": "Task 2 · Другое",
+  "page": 87,
+  "pdf": "Cambridge IELTS 17.pdf"
+ },
+ {
+  "book": 18,
+  "test": 1,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 31,
+  "pdf": "Cambridge IELTS 18.pdf"
+ },
+ {
+  "book": 18,
+  "test": 1,
+  "task": 2,
+  "type": "Task 2 · Opinion (agree / disagree)",
+  "page": 32,
+  "pdf": "Cambridge IELTS 18.pdf"
+ },
+ {
+  "book": 18,
+  "test": 2,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 54,
+  "pdf": "Cambridge IELTS 18.pdf"
+ },
+ {
+  "book": 18,
+  "test": 2,
+  "task": 2,
+  "type": "Task 2 · Discuss both views + opinion",
+  "page": 55,
+  "pdf": "Cambridge IELTS 18.pdf"
+ },
+ {
+  "book": 18,
+  "test": 3,
+  "task": 1,
+  "type": "Task 1 · Process / diagram",
+  "page": 77,
+  "pdf": "Cambridge IELTS 18.pdf"
+ },
+ {
+  "book": 18,
+  "test": 3,
+  "task": 2,
+  "type": "Task 2 · Другое",
+  "page": 78,
+  "pdf": "Cambridge IELTS 18.pdf"
+ },
+ {
+  "book": 18,
+  "test": 4,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 98,
+  "pdf": "Cambridge IELTS 18.pdf"
+ },
+ {
+  "book": 18,
+  "test": 4,
+  "task": 2,
+  "type": "Task 2 · Advantages / disadvantages",
+  "page": 99,
+  "pdf": "Cambridge IELTS 18.pdf"
+ },
+ {
+  "book": 19,
+  "test": 1,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 31,
+  "pdf": "Cambridge IELTS 19.pdf"
+ },
+ {
+  "book": 19,
+  "test": 1,
+  "task": 2,
+  "type": "Task 2 · Discuss both views + opinion",
+  "page": 32,
+  "pdf": "Cambridge IELTS 19.pdf"
+ },
+ {
+  "book": 19,
+  "test": 2,
+  "task": 1,
+  "type": "Task 1 · Map / plan",
+  "page": 53,
+  "pdf": "Cambridge IELTS 19.pdf"
+ },
+ {
+  "book": 19,
+  "test": 2,
+  "task": 2,
+  "type": "Task 2 · Opinion (agree / disagree)",
+  "page": 54,
+  "pdf": "Cambridge IELTS 19.pdf"
+ },
+ {
+  "book": 19,
+  "test": 3,
+  "task": 1,
+  "type": "Task 1 · Process / diagram",
+  "page": 76,
+  "pdf": "Cambridge IELTS 19.pdf"
+ },
+ {
+  "book": 19,
+  "test": 3,
+  "task": 2,
+  "type": "Task 2 · Opinion (agree / disagree)",
+  "page": 77,
+  "pdf": "Cambridge IELTS 19.pdf"
+ },
+ {
+  "book": 19,
+  "test": 4,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 97,
+  "pdf": "Cambridge IELTS 19.pdf"
+ },
+ {
+  "book": 19,
+  "test": 4,
+  "task": 2,
+  "type": "Task 2 · Advantages / disadvantages",
+  "page": 98,
+  "pdf": "Cambridge IELTS 19.pdf"
+ },
+ {
+  "book": 21,
+  "test": 1,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 30,
+  "pdf": "Cambridge IELTS 21.pdf"
+ },
+ {
+  "book": 21,
+  "test": 1,
+  "task": 2,
+  "type": "Task 2 · Opinion (agree / disagree)",
+  "page": 31,
+  "pdf": "Cambridge IELTS 21.pdf"
+ },
+ {
+  "book": 21,
+  "test": 2,
+  "task": 1,
+  "type": "Task 1 · Map / plan",
+  "page": 52,
+  "pdf": "Cambridge IELTS 21.pdf"
+ },
+ {
+  "book": 21,
+  "test": 2,
+  "task": 2,
+  "type": "Task 2 · Discuss both views + opinion",
+  "page": 53,
+  "pdf": "Cambridge IELTS 21.pdf"
+ },
+ {
+  "book": 21,
+  "test": 3,
+  "task": 1,
+  "type": "Task 1 · Process / diagram",
+  "page": 73,
+  "pdf": "Cambridge IELTS 21.pdf"
+ },
+ {
+  "book": 21,
+  "test": 3,
+  "task": 2,
+  "type": "Task 2 · Advantages / disadvantages",
+  "page": 74,
+  "pdf": "Cambridge IELTS 21.pdf"
+ },
+ {
+  "book": 21,
+  "test": 4,
+  "task": 1,
+  "type": "Task 1 · Mixed charts",
+  "page": 95,
+  "pdf": "Cambridge IELTS 21.pdf"
+ },
+ {
+  "book": 21,
+  "test": 4,
+  "task": 2,
+  "type": "Task 2 · Opinion (agree / disagree)",
+  "page": 96,
+  "pdf": "Cambridge IELTS 21.pdf"
+ }
+]

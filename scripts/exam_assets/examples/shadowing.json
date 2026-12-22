@@ -1,0 +1,36 @@
+{
+ "id": "shadowing-2026-10-21",
+ "date": "2026-10-21",
+ "title": "Shadowing + тезис 2026-10-21: Цели и мотивация",
+ "intro": "Один раздел **Writing**: видео ≈ 3 минуты, короткая разминка shadowing и **тезис на английском** (основное задание). Рабочий уровень лексики — B2 (по умолчанию: профиль не заполнен). Фокус: W-LR-FANCY, W-LR-REP, W-GRA-SYS, W-TA-DEV.",
+ "sections": [
+  {
+   "skill": "writing",
+   "item": "shadowing",
+   "title": "Writing: тезис по видео",
+   "minutes": 30,
+   "intro": "1. Посмотрите видео один раз с английскими субтитрами (≈ 3 мин): поймите главную мысль и как она обоснована.\n2. Shadowing, разминка (5–7 мин): выберите 2–3 фразы и повторите вслух за спикером по 2–3 раза. Произношение не оценивается.\n3. Выберите минимум 3 единицы лексики для тезиса.\n4. **Основное задание (≈ 15 мин):** закройте видео и напишите тезис.",
+   "part_title": "Task",
+   "banner": "You should spend about 15 minutes writing your summary. Write 3–4 sentences (50–80 words).",
+   "video": {
+    "embed": "https://embed.ted.com/talks/derek_sivers_keep_your_goals_to_yourself",
+    "url": "https://www.ted.com/talks/derek_sivers_keep_your_goals_to_yourself",
+    "title": "Derek Sivers: Keep your goals to yourself (TEDGlobal 2010, ≈ 3 мин)"
+   },
+   "prompt": "**Write a summary of the main idea of the talk.** Give the main idea and one reason or example, **in your own words**. Write **50–80 words** in 3–4 sentences.\n\nКороткое выступление на TEDGlobal 2010: предприниматель Derek Sivers говорит о личных целях и о том, как на них влияет общение с другими людьми. Субтитры и «Read transcript» есть на странице TED.\n\n## Фразы для повторения\n| время | фраза | чем полезна для письма |\n|---|---|---|\n| начало | \"Imagine telling someone that you meet today what you're going to do.\" | косвенный вопрос без инверсии |\n| первая половина | \"Any time you have a goal, there are some steps that need to be done\" | there are + that need to be done |\n| середина | \"So this goes against the conventional wisdom\" | связка для Task 2: неожиданный взгляд |\n| середина | \"you're less motivated to do the actual hard work necessary\" | less + прилагательное + to do |\n| конец | \"You can delay the gratification that the social acknowledgement brings\" | абстрактные существительные + придаточное |\n\n## Лексика (★ удобны для тезиса)\n| слово/фраза | перевод | уровень | пример и как использовать |\n|---|---|---|---|\n| ★ conventional wisdom | общепринятое мнение | C1 | Conventional wisdom says that homework improves results, but evidence is mixed. |\n| ★ go against | противоречить | B2 | The new rule goes against the interests of small businesses. Не путать с be against. |\n| ★ be less likely to do | с меньшей вероятностью сделать | B2 | Students who sleep badly are less likely to concentrate. |\n| ★ resist the temptation to do | удержаться от соблазна | C1 | Shoppers should resist the temptation to buy things they do not need. |\n| delay gratification | откладывать награду | C1 | Children who can delay gratification often do better at school. |\n| acknowledge | признавать, отмечать | B2–C1 | The manager acknowledged the team's effort. Без about. |\n| commitment to sth | обязательство, преданность | B2 | Learning a language requires a long-term commitment to practice. |\n| be motivated to do | иметь мотивацию | B2 | Employees are more motivated to work when they feel valued. |\n| hold sb to sth | заставить выполнить обещанное | C1 | Voters should hold politicians to their promises. |\n| be tricked into doing | быть обманом вынужденным | C1 | Consumers are often tricked into paying for extra services. |\n\n## Каркас\n1) главная мысль (The speaker argues / explains that…); 2) причина или пример (This matters because… / For example,…); 3) вывод по желанию (As a result,…).\n\n## На что обратить внимание\n- **Правило 100% (W-LR-FANCY):** C1-единицы берите, только если уверены в значении. Лучше 3 точных слова, чем 5 не к месту.\n- **W-GRA-SYS:** resist the temptation **to** announce, less likely **to** succeed, но tricked into **feeling**, commitment to **practising**.\n- **W-TA-DEV / W-LR-REP:** добавьте причину или факт из видео; не повторяйте *goal* в каждом предложении (*aim, plan, ambition, intention*).",
+   "min_words": 50,
+   "max_words": 80,
+   "extra": [
+    {"id": "repeats", "label": "Shadowing: сколько раз повторили за спикером (✓ или число)", "placeholder": "например, 3"}
+   ],
+   "checklist": [
+    "Ответил(а) на «о чём видео»?",
+    "3–4 законченных предложения, 50–80 слов?",
+    "Артикли, согласование, времена?",
+    "Пересказ своими словами, не дословно?",
+    "Не меньше 3 новых слов использованы точно?"
+   ],
+   "review": "Сравните со своим тезисом и перепишите одно слабое предложение с новым словом. Проверку тезиса по критериям Writing можно попросить («проверь тезис за 2026-10-21»): это будет AI estimate, not an official result.\n\n## Образец тезиса\n> The speaker argues that sharing a goal with others can make people **less likely to** achieve it. When friends **acknowledge** our plans, the mind feels that the job is already partly done, so we become less **motivated** to work. This **goes against the conventional wisdom** that announcing goals keeps us committed. Therefore, it is better to **resist the temptation** to talk and simply start working.\n\n(65 слов)\n\n**Что в нём главное:** Sivers утверждает, что рассказ о цели даёт преждевременное чувство удовлетворения («социальная реальность»): мозг воспринимает разговор как сделанное дело, и мотивация падает. Доказательство — эксперименты Gollwitzer (2009, 163 человека): объявившие цель бросали работу в среднем через 33 минуты из 45 и считали себя ближе к цели, чем молчавшие. Совет: не объявлять цель, отложить «награду» признания или сформулировать цель так, чтобы она не приносила удовлетворения.\n\n*Источник расшифровки: TED (страница выступления); полный текст воспроизведён в приложении к статье JALT The Language Teacher 47.2. Здесь расшифровка не копируется.*"
+  }
+ ]
+}
