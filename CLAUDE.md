@@ -12,6 +12,7 @@ An IELTS tutor for one student per copy, with **five tracks**: full preparation,
 ## Single source of truth
 - Order of work per track → `.claude/skills/ielts-tutor/references/tracks.md`; root folders `1-…`–`5-…` explain it to the student and hold materials and ready vocabulary (`Словарь.md`)
 - Strong/weak question types → `learner/карты/` (built by `scripts/skill_map.py`); Anki tables for all four skills → `learner/anki/` (built by `scripts/anki_export.py`). Never edit either by hand; `learner/карты/Writing.md` is kept by the tutor
+- Mobile version → `Мобильная версия/` is **generated** by `python scripts/build_mobile.py` (rules: `templates/mobile/Правила.md`). After changing methodology, criteria or vocabulary, rebuild it; never edit the result
 - Teaching methodology → `.claude/skills/ielts-tutor/references/*`
 - Grading criteria, band tables, calibration correction → `assessment/`
 - How accurate the grading is → `calibration/`

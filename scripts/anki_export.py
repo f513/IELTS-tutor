@@ -63,7 +63,7 @@ def skill_of(r):
     return SOURCES.get(first, "speaking")
 
 
-def cards(skill):
+def cards(skill, personal=True):
     base, side = DECKS[skill]
     label, seen, out = skill.title(), set(), []
 
@@ -84,7 +84,8 @@ def cards(skill):
             add(r["key"], label, r["перевод"] + tail, tags)
 
     root = f"ielts::{skill}"
-    mine = [(r, f"{root}::мои_слова") for r in rows("learner/wordlist.md") + rows("Обучение/Лексика.md") if skill_of(r) == skill]
+    own_rows = rows("learner/wordlist.md") + rows("Обучение/Лексика.md") if personal else []
+    mine = [(r, f"{root}::мои_слова") for r in own_rows if skill_of(r) == skill]
     for r, t in mine:  # личные слова первыми: их карточка важнее готовой
         if r.get("перевод"):
             word(r, ("ru", "en"), t)
